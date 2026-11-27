@@ -1,0 +1,21 @@
+,,,,total mass (m),gravitational acc (g),track width (T),wheel base (L),radius of steering (R),redius of track (Rtr),Scrub radius (d),Kingpin-to-kingpin (T*),?,width of the wheel (a),Ackermann steering angles (?i),?oA,Effective scrub radius (h),Static tyre-to-ground friction(?e),Static load per front wheel (W),weight ,turning scrub moment (Ms),?1,?2,Effective steering arm length (a1),a2,F1,F2,Ftot,r_servo,Tservo,?,?,SF,Lateral Weight Transfer (Wf),?,real acceleration (ay),Cornering grip limit (ay_max),Rollover threshold (ay_roll),velocity max (vmax),velocity target (v),centre of gravity hight (hcg),weight transfere for outer (Wfo),Wfi
+,,,,17.2,9.81,0.429,0.6,2,5,0.03,0.369,17.09266295,0.079,18.57442455,15.15984302,0.039917971,0.65,42.183,168.732,1.094508863,0,0,0.052570686,0.052570686,20.81975602,20.81975602,41.63951204,0.02,1.469629837,0,0.85,1.5,21.46867916,0.5,8.92448,6.3765,17.535375,5.646459067,6.68,0.12,63.1081912,20.17083288
+,,,,,,,,,,,,,,tan(?i)=L/(R-T/2),tan(?oA)=L/(R+T/2),root(d^2+(a/3)^2),,,mass * gravity,,Tie-rod angle to rack axis,,a=r_arm*cos(?+?s),,(Ms/a1 )*cos (gamma),,,,T=SF*(F*r_servo*cos(?s)/?),maximum,steering effeciency,, W_f = ?*m*ay*hcg/T,,ay=v^2/R,mue*g,(T/2hcg)*g,root(mue*g*R),target velocity,,Wfo=F+Wf,Wfo=F-Wf
+,,,,,,,,,,,,0.298323246,,Track loop angles,,,,,,,,,,,,,,,14.31 kg\cm,,,,Wf_max,,,,,,,, Wfo_max,Wfi_max
+,,,,,,,,,,,,tan(?)=(T*/2L),,7.146382175,6.563802125,,,,,,,,,,,,,,,,,,15.33927273,,,,,,,,56.97878477,26.30023932
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Note: all masses in KG and all dimensions in meter,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,summery,Torque,weight transfere,max entring velocity,max cornering acc,Rollover threshold (ay_roll),weight transfere for outer (Wfo),Wfi,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,1.469629837,21.46867916,5.646459067,6.3765,17.535375,63.1081912,20.17083288,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,14.69 kg/cm,Wf_max,velocity target,real acceleration (ay),, Wfo_max,Wfi_max,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,15.33927273,6.68,8.92448,,56.97878477,26.30023932,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,servo motors,model,torque,price,seller,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,MG996R,11–13 kg·cm,245-195,future-ram,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,FB5311M,15.5 kg.cm,"1,250.00 EGP",ram electronics,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,OSEPP LS-8101F,13kg,"1,450.00",makers,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,MG995,12 kg·cm,180,makers,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,FS5113R,14kg.cm,340(sold out)-800,makers-ram,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,FS5115M,15.5 kg.cm,950,ram electronics,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
